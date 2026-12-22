@@ -109,6 +109,11 @@
             <version>${jsonld-common-java.version}</version>
         </dependency>
         <dependency>
+            <!-- in-memory cache for remote JSON-LD contexts (optional dependency of jsonld-common-java) -->
+            <groupId>com.github.ben-manes.caffeine</groupId>
+            <artifactId>caffeine</artifactId>
+        </dependency>
+        <dependency>
             <groupId>io.inji</groupId>
             <artifactId>vcverifier-jar</artifactId>
             <version>${vcverifier-jar.version}</version>
